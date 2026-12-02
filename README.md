@@ -154,4 +154,4 @@ Alle innstillingene i `.env` er forklart i `.env.example`.
 
 - Spesifikasjon: [`_bmad-output/specs/spec-ai-study-buddy/SPEC.md`](_bmad-output/specs/spec-ai-study-buddy/SPEC.md)
 - Arkitektur: [`ARCHITECTURE-SPINE.md`](<_bmad-output/planning-artifacts/architecture/architecture-Prosjekt A-2026-11-13/ARCHITECTURE-SPINE.md>) og [`SETUP-GUIDE.md`](<_bmad-output/planning-artifacts/architecture/architecture-Prosjekt A-2026-11-13/SETUP-GUIDE.md>)
-- Kvalitet og målinger: [`docs/quality/`](docs/quality/)
+- Kvalitet og målinger: [`docs/quality/`](docs/quality/), med kjente begrensninger i [`known-limitations.md`](docs/quality/known-limitations.md)

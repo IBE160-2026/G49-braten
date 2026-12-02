@@ -35,7 +35,7 @@ project_key: NOKEY
 tracking_system: file-system
 story_location: _bmad-output/specs/spec-ai-study-buddy/stories
 development_status:
-  epic-1: in-progress
+  epic-1: done  # v1 scope done 2026-12-02; 1-9b left for after v1
   1-1-project-skeleton-environment-settings-and-test-harness: done
   1-2-accounts-sign-in-and-ownership: done
   1-3a-shell-courses-and-a-basic-home: done
@@ -47,21 +47,21 @@ development_status:
   1-8-practice-mode-quiz-and-grading: done
   1-8b-grade-override-and-delete-question: done
   1-9-quiz-result-and-retry-round: done
-  1-9b-act-on-result-rows-in-place: backlog
+  1-9b-act-on-result-rows-in-place: backlog  # after v1 (docs/quality/known-limitations.md)
   1-10-real-mode-privacy-notice-and-key-handling: done
   epic-1-retrospective: done
 
-  epic-2: in-progress
+  epic-2: done  # v1 scope done 2026-12-02; 2-13b and 2-13c left for after v1
   2-11-flashcard-browsing-and-leitner-review: done
   2-11b-flashcard-browsing: done
   2-12-topic-score-course-score-weak-topics-and-quiz-history: done
   2-13-next-step-on-home-and-the-course-overview: done
-  2-13b-seven-day-forecast-chart: backlog
-  2-13c-trend-answer-history-and-topic-forecast-panel: backlog
+  2-13b-seven-day-forecast-chart: backlog  # after v1
+  2-13c-trend-answer-history-and-topic-forecast-panel: backlog  # after v1
   2-14-examiner-path-end-to-end-and-the-readme: done
   epic-2-retrospective: done
 
-  epic-3: backlog
+  epic-3: backlog  # Should features (PRD §7.2), not in v1
   3-15-exam-mode-quiz: backlog
   3-16-simpler-explanation: backlog
   3-17-word-files: backlog
