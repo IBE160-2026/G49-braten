@@ -130,6 +130,8 @@ Du kjører én av dem med for eksempel `uv run pytest -k test_fr15_next_due_move
 
 Dette trenger ikke sensor. Det er for deg som vil lage studiemateriell fra egne filer.
 
+**Ekte modus er ikke målt.** Prosjektet har ikke brukt en betalt nøkkel. Ekte modus er testet automatisk mot et simulert API (forespørsler, feil, tidsgrenser, personvern og daglig grense), men svartidene i NFR-3, innholdssjekken i NFR-5 og SM-3 krever ekte svar fra modellen og er ikke kjørt. Hva som er verifisert, hva som ikke er det, og hvordan det måles senere, står i [`docs/quality/real-mode-not-measured.md`](docs/quality/real-mode-not-measured.md).
+
 1. **Lag en konto** i Anthropic Console (<https://console.anthropic.com>).
 2. **Kjøp en liten forhåndsbetalt kreditt.** Modellen har ikke gratisnivå. Å generere én PDF på 20 sider koster godt under 1 cent, og appen stopper deg ved 20 genereringer per dag (NFR-7).
 3. **Sett en månedlig utgiftsgrense** i Console, så en feil aldri kan koste mer enn du har valgt.

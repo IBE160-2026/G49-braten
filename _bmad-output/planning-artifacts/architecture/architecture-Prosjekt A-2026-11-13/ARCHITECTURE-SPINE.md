@@ -211,7 +211,7 @@ stateDiagram-v2
   - **Full pages.** Every URL renders a full page.
   - **Partials.** A view returns a named `{% partialdef %}` partial, chosen by `request.htmx.target`, only for an HTMX request that is not a history restore. It sends `Vary: HX-Request, HX-Target, HX-History-Restore-Request` (the `core.http` decorator). htmx runs with `historyRestoreAsHxRequest: false`.
   - **Titles.** A partial that changes the URL emits `<title>` as its first top-level node; other partials emit none.
-  - **No lazy loading.** Pages render complete, with no lazy sections or skeletons. The one exception is a pending-Grade cell, which may send one POST with `hx-trigger="load"`.
+  - **No lazy loading.** Pages render complete, with no lazy sections or skeletons. There are two exceptions, each of which may send one POST with `hx-trigger="load"`: a pending-Grade cell, and a `pending` Source row, which starts its own generation (story 6, choice 1A).
   - **Client code.** It is vendored htmx 2.0 plus one `static/js/app.js`, both loaded in `<head>` with `defer`. `app.js` binds only delegated listeners on `document`. Nothing is built or bundled.
   - **CSRF.** The token is sent through `hx-headers` on `<body>`.
   - **Language.** Norwegian bokmål text lives only in templates and `core/messages.py`. Identifiers, models and URLs are English and use PRD glossary terms.

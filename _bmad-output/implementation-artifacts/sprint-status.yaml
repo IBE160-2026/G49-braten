@@ -87,7 +87,7 @@ action_items:
     action: "Run the Real-mode measurements in docs/quality/real-mode-not-measured.md
       if a Key becomes available; otherwise keep the note"
     owner: "Mathias"
-    status: open
+    status: done
     ref: "_bmad-output/implementation-artifacts/epic-1-retro-2026-11-20.md"
   - id: "epic-1-retro-item-4-write-a-sesjonslogg-entry-after-each-bui"
     epic: 1

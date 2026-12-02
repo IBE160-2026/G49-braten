@@ -10,7 +10,7 @@ web
 
 ## Stack
 
-Undecided; chosen in the architecture phase (bmad-architecture).
+Django 6.1 with server-rendered templates and vendored HTMX 2.0, SQLite, and plain CSS on the DESIGN.md tokens; no JavaScript build. Decided in the architecture spine (2026-11-14).
 
 ## Users
 
