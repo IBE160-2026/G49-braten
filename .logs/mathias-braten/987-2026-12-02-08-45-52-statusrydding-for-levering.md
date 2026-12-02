@@ -22,8 +22,8 @@ Mathias vil bli ferdig med prosjektet før leveringen 7. desember. Uten API-nøk
 - SM-2 er kjørt. Det ble gjort mot en fersk klone fra GitHub (`07401c1`) uten nøkkel. README-stegene 1–8 og ut- og innlogging ble fulgt i Chromium med et Playwright-skript i scratchpad. Alle ti sjekkene består, og de 21 testene i README-tabellen består. Rapport i `docs/quality/sm2-run-2026-12-02.md` (commit `2b5fcba`).
 - Bekreftet i nettleseren at en ny kilde starter genereringen selv og blir «Klar · 1 element fjernet» (punktet fra 2026-11-16 er lukket).
 - Funn, ikke en feil i sjekklista: fanetallene «Quiz · 0» og «Test deg selv · 0 kort» oppdateres ikke når kilden blir Klar på Kilder-fanen, først ved neste sidelasting eller klikk på en fane.
+- Fanetallene er rettet (commit `1e6c120`). Genererings-POST-en sender nå fanene med på nytt (`hx-swap-oob`). Tallene og fanene kommer fra én hjelper i `studymat.services`, som begge viewene bruker. Det er to nye enhetstester og én nettlesertest, og nettlesertesten feiler uten rettingen. `uv run pytest` ga 904 bestått, og `-m browser` ga 21 bestått.
 
 ### Åpne punkter
 - Gå gjennom sensorstien (UJ-5) for hånd i nettleseren. Den er gått gjennom automatisk, men et menneskelig blikk på utseendet gjenstår.
 - NFR-2: fersk klone på en annen maskin enn utviklerens.
-- Valgfritt: oppdater fanetallene på temasiden når en kilde blir Klar.
