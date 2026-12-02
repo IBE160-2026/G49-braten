@@ -210,6 +210,9 @@ def generate(request, source_id):
         {
             "source": source,
             "generation_blocked": gateway.remaining_today(request.user) == 0,
+            # The tema-tabs again, out of band: a Source turning ready changes the Quiz and Kort counts.
+            "tabs": services.topic_tabs(services.topic_counts(request.user, source.topic)),
+            "topic_url": resolve_url("web:topic", source.topic_id),
             # The row's «⋯» menu returns to the page, not to this POST URL.
             "menu_next": sources_tab,
         },

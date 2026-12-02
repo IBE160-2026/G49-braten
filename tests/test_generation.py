@@ -151,6 +151,25 @@ def test_fr9_sample_row_reads_ready_with_one_item_removed(client_ida, sample):
     assert "hx-trigger" not in body
 
 
+def test_fr23_ready_row_refreshes_the_tab_counts_out_of_band(client_ida, sample):
+    """The tema-tabs come back with the row, so «Quiz» and «Test deg selv» stop reading 0."""
+    body = client_ida.post(generate_url(sample), **HTMX).content.decode()
+    tabs = body.split('id="tema-tabs"', 1)[1].split("</div>", 1)[0]
+    assert 'hx-swap-oob="true"' in tabs
+    questions = Question.objects.filter(source=sample).count()
+    cards = Flashcard.objects.filter(source=sample).count()
+    assert questions and cards
+    assert f"Quiz<span class=\"tab-count\"><span class=\"tab-count-sep\"> · </span>{questions}</span>" in tabs
+    assert f"{cards} kort</span>" in tabs
+    assert 'id="tab-sources" href="/topics/%d/?tab=sources" aria-selected="true"' % sample.topic_id in tabs
+
+
+def test_fr23_failed_row_keeps_the_tab_counts_at_zero(client_ida, other):
+    body = client_ida.post(generate_url(other), **HTMX).content.decode()
+    tabs = body.split('id="tema-tabs"', 1)[1].split("</div>", 1)[0]
+    assert "0 kort</span>" in tabs
+
+
 def test_fr9_items_cascade_with_the_source(ida, sample):
     studymat_services.generate(ida, sample)
     services.delete_source(sample)

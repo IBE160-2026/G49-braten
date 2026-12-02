@@ -13,12 +13,32 @@ from ai import gateway
 from ai.errors import AIError, InvalidFormat
 from ai.schemas import GenerateRequest, Location
 from courses import services as courses_services
-from courses.models import FailureReason, Source, SourceKind
+from courses.models import FailureReason, Source, SourceKind, Status
 from ingestion.models import SourceText
 from studymat import checks
 from studymat.models import Flashcard, KeyConcept, Question, Summary
 
 logger = logging.getLogger(__name__)
+
+
+def topic_counts(student, topic) -> dict:
+    """P05's tab counts: Questions and Flashcards from ready Sources only (FR-9), and all Sources."""
+    ready_items = {"student": student, "source__topic": topic, "source__status": Status.READY}
+    return {
+        "questions": Question.objects.filter(**ready_items).count(),
+        "cards": Flashcard.objects.filter(**ready_items).count(),
+        "sources": Source.objects.for_student(student).filter(topic=topic).count(),
+    }
+
+
+def topic_tabs(counts: dict) -> list[dict]:
+    """The four tema-tabs with their count chips (FR-23), in their fixed order."""
+    return [
+        {"key": "summary", "label": "Sammendrag", "count": ""},
+        {"key": "quiz", "label": "Quiz", "count": str(counts["questions"])},
+        {"key": "selftest", "label": "Test deg selv", "count": f"{counts['cards']} kort"},
+        {"key": "sources", "label": "Kilder", "count": str(counts["sources"])},
+    ]
 
 
 def locations(source: Source) -> list[Location]:

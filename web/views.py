@@ -17,7 +17,8 @@ from progress import services as progress_services
 from quiz import services as quiz_services
 from quiz.rules import Grade
 from review import services as review_services
-from studymat.models import Flashcard, KeyConcept, Question
+from studymat import services as studymat_services
+from studymat.models import KeyConcept
 from web.context_processors import THEME_COOKIE, THEMES
 from web.forms import WeakQuizForm
 
@@ -170,13 +171,7 @@ def topic(request, topic_id):
     if tab not in TABS:
         tab = DEFAULT_TAB
     sources = Source.objects.for_student(request.user).filter(topic=topic)
-    # Questions and Flashcards count only from ready kilder (FR-9: not used until ready).
-    ready_items = {"student": request.user, "source__topic": topic, "source__status": Status.READY}
-    counts = {
-        "questions": Question.objects.filter(**ready_items).count(),
-        "cards": Flashcard.objects.filter(**ready_items).count(),
-        "sources": sources.count(),
-    }
+    counts = studymat_services.topic_counts(request.user, topic)
     context = {
         "topic": topic,
         "course": course,
@@ -185,12 +180,7 @@ def topic(request, topic_id):
         "tab": tab,
         "counts": counts,
         # Label and count chip per tab; the chip hides below 600 px (visually only).
-        "tabs": [
-            {"key": "summary", "label": "Sammendrag", "count": ""},
-            {"key": "quiz", "label": "Quiz", "count": str(counts["questions"])},
-            {"key": "selftest", "label": "Test deg selv", "count": f"{counts['cards']} kort"},
-            {"key": "sources", "label": "Kilder", "count": str(counts["sources"])},
-        ],
+        "tabs": studymat_services.topic_tabs(counts),
         "breadcrumb": [
             {"label": "Hjem", "url": resolve_url("web:home")},
             {"label": course.name, "url": resolve_url("web:course", course.id)},
