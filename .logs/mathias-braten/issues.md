@@ -45,6 +45,6 @@
 - [x] 2026-11-23 [oq1-pdf-uttrekk](989-2026-11-23-15-34-38-oq1-pdf-uttrekk.md) — LaTeX/Type 3-PDF-er gir glyfnavn som passerer MIN_TEXT_CHARS: legg til en sjekk i ingestion, eller noter det som kjent begrensning (løst 2026-11-23: sjekken `unmapped_font_pdf` er lagt inn)
 - [x] 2026-11-25 [nettlesertester-app-js](988-2026-11-25-10-08-52-nettlesertester-app-js.md) — gjennomgå nettlesertestene og P07-fiksen i app.js (spec-retro-e1-1 står som in-progress) (løst 2026-11-25: gjennomgått og committet, 1388911)
 - [x] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — før levering: kjør SM-2-sjekklista i README i Mock mode (løst 2026-12-02: alle ti består, docs/quality/sm2-run-2026-12-02.md)
-- [ ] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — før levering: gå gjennom sensorstien (UJ-5) for hånd i nettleseren
+- [x] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — før levering: gå gjennom sensorstien (UJ-5) for hånd i nettleseren (løst 2026-12-02: gått gjennom for hånd, alt så bra ut)
 - [ ] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — NFR-2: fersk klone på en annen maskin enn utviklerens
 - [x] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — valgfritt: fanetallene (Quiz, Test deg selv) oppdateres ikke når en kilde blir Klar på Kilder-fanen (løst 2026-12-02: rettet, 1e6c120)
