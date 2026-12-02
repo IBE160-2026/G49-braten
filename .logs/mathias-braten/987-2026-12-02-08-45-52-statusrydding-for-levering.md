@@ -30,5 +30,7 @@ Mathias vil bli ferdig med prosjektet før leveringen 7. desember. Uten API-nøk
   - Ny `docs/quality/known-limitations.md` med kjente begrensninger og hva som kommer etter v1, lenket fra README.
   - `uv run pytest` ga 904 bestått.
 
+- NFR-2 på en annen maskin utgår, fordi Mathias ikke har tilgang til en annen maskin. Det er notert i `docs/quality/nfr2-fresh-clone.md` og `known-limitations.md`. Alle kjøringene med fersk klone er gjort på utviklerens Mac.
+
 ### Åpne punkter
-- NFR-2: fersk klone på en annen maskin enn utviklerens.
+Ingen. Prosjektet er klart til levering. Rapporten skrives i en egen økt.
