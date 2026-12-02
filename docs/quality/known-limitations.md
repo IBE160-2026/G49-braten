@@ -6,6 +6,8 @@ What v1 does not do, and why. Each item comes from `_bmad-output/implementation-
 
 - **Real mode.** Response times (NFR-3), the content check (NFR-5) and SM-3 need a paid Key and were not run. Real mode is tested against a faked API. See [real-mode-not-measured.md](real-mode-not-measured.md).
 
+- **NFR-2 on another machine.** Every fresh-clone run used the developer's Mac with uv already installed; no other machine was available. See [nfr2-fresh-clone.md](nfr2-fresh-clone.md).
+
 ## Security and robustness (matter mainly for a Hosted instance, which v1 does not have)
 
 - **HTTPS hardening** (SSL redirect, HSTS, proxy header) is not set, because FR-25 Hosted instance is Should and was not built.

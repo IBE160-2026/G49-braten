@@ -1,6 +1,6 @@
 # NFR-2: fresh-clone runs (implementer's machine)
 
-Status: **passed from the GitHub URL with a cold uv cache and a freshly downloaded Python (run 2, below).** Run 1's deviations 1–3 are closed by run 2, except that both runs used the implementer's machine with uv already installed. The run on another machine is still the Author's (NFR-2, SETUP-GUIDE Part A).
+Status: **passed from the GitHub URL with a cold uv cache and a freshly downloaded Python (run 2, below).** Run 1's deviations 1–3 are closed by run 2, except that both runs used the implementer's machine with uv already installed. **No run on another machine was done:** the Author had no other machine available (decision 2026-12-02). A third clean clone from GitHub on the same machine passed the SM-2 checklist on 2026-12-02 ([sm2-run-2026-12-02.md](sm2-run-2026-12-02.md)).
 
 ## Run 2: from GitHub, cold cache (2026-11-19)
 
