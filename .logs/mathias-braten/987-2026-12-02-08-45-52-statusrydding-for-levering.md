@@ -24,6 +24,11 @@ Mathias vil bli ferdig med prosjektet før leveringen 7. desember. Uten API-nøk
 - Funn, ikke en feil i sjekklista: fanetallene «Quiz · 0» og «Test deg selv · 0 kort» oppdateres ikke når kilden blir Klar på Kilder-fanen, først ved neste sidelasting eller klikk på en fane.
 - Fanetallene er rettet (commit `1e6c120`). Genererings-POST-en sender nå fanene med på nytt (`hx-swap-oob`). Tallene og fanene kommer fra én hjelper i `studymat.services`, som begge viewene bruker. Det er to nye enhetstester og én nettlesertest, og nettlesertesten feiler uten rettingen. `uv run pytest` ga 904 bestått, og `-m browser` ga 21 bestått.
 - Mathias klikket seg gjennom sensorstien (UJ-5) for hånd i nettleseren (lokal server, demomodus). Alt så bra ut.
+- Opprydning (commit `dcc8ca0`):
+  - `sprint-status.yaml`: epic 1 og 2 er satt til `done` for v1. 1-9b, 2-13b og 2-13c står i backlog med merknaden «after v1».
+  - `deferred-work.md`: alle 24 punktene er merket. 11 er løst og 13 er satt til `after-v1`.
+  - Ny `docs/quality/known-limitations.md` med kjente begrensninger og hva som kommer etter v1, lenket fra README.
+  - `uv run pytest` ga 904 bestått.
 
 ### Åpne punkter
 - NFR-2: fersk klone på en annen maskin enn utviklerens.
