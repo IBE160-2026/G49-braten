@@ -51,4 +51,4 @@
 - [x] 2026-12-06 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — les gjennom refleksjonen i rapporten og rett det som ikke stemmer; eksporter PDF på nytt ved endringer (erstattet 2026-12-09: rapporten skrives med egne ord og leveres som .md)
 - [x] 2026-12-06 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — sjekk rapporten mot IBE160-kravene, eksporter og lever innen 7. desember
 - [ ] 2026-12-09 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — kjør ekte modus mot det ekte API-et med egen nøkkel før 15. desember, siden sensor tester med egen nøkkel
-- [ ] 2026-12-09 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — les gjennom refleksjonsrapporten (../refleksjonsrapport-IBE160.md), rett den og lever den som .md på WISEflow innen 15. desember
+- [ ] 2026-12-09 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — fyll inn Student-ID i refleksjonsrapporten (../refleksjonsrapport-IBE160.md, etter faglærerens mal), les gjennom, rett og lever den som .md på WISEflow innen 15. desember
