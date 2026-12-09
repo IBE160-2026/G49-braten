@@ -48,5 +48,7 @@
 - [x] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — før levering: gå gjennom sensorstien (UJ-5) for hånd i nettleseren (løst 2026-12-02: gått gjennom for hånd, alt så bra ut)
 - [x] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — NFR-2: fersk klone på en annen maskin enn utviklerens (løst 2026-12-02: utgår, ingen annen maskin tilgjengelig; notert i docs/quality/nfr2-fresh-clone.md og known-limitations.md)
 - [x] 2026-12-02 [statusrydding-for-levering](987-2026-12-02-08-45-52-statusrydding-for-levering.md) — valgfritt: fanetallene (Quiz, Test deg selv) oppdateres ikke når en kilde blir Klar på Kilder-fanen (løst 2026-12-02: rettet, 1e6c120)
-- [ ] 2026-12-06 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — les gjennom refleksjonen i rapporten og rett det som ikke stemmer; eksporter PDF på nytt ved endringer
-- [ ] 2026-12-06 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — sjekk rapporten mot IBE160-kravene, eksporter og lever innen 7. desember
+- [x] 2026-12-06 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — les gjennom refleksjonen i rapporten og rett det som ikke stemmer; eksporter PDF på nytt ved endringer (erstattet 2026-12-09: rapporten skrives med egne ord og leveres som .md)
+- [x] 2026-12-06 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — sjekk rapporten mot IBE160-kravene, eksporter og lever innen 7. desember
+- [ ] 2026-12-09 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — kjør ekte modus mot det ekte API-et med egen nøkkel før 15. desember, siden sensor tester med egen nøkkel
+- [ ] 2026-12-09 [prosjektrapport](986-2026-12-06-10-34-52-prosjektrapport.md) — skriv refleksjonsrapporten med egne ord og lever den som .md på WISEflow innen 15. desember
