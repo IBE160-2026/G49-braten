@@ -128,7 +128,7 @@ Du kjører én av dem med for eksempel `uv run pytest -k test_fr15_next_due_move
 
 ## Ekte modus (med API-nøkkel)
 
-Dette trenger ikke sensor. Det er for deg som vil lage studiemateriell fra egne filer.
+Ekte modus trengs for å lage studiemateriell fra egne filer. Den eneste nøkkelen som trengs, er `ANTHROPIC_API_KEY` fra Anthropic. Appen bruker modellen Claude Haiku 5.5 (`claude-haiku-5-5`).
 
 **Ekte modus er ikke målt.** Prosjektet har ikke brukt en betalt nøkkel. Ekte modus er testet automatisk mot et simulert API (forespørsler, feil, tidsgrenser, personvern og daglig grense), men svartidene i NFR-3, innholdssjekken i NFR-5 og SM-3 krever ekte svar fra modellen og er ikke kjørt. Hva som er verifisert, hva som ikke er det, og hvordan det måles senere, står i [`docs/quality/real-mode-not-measured.md`](docs/quality/real-mode-not-measured.md).
 
